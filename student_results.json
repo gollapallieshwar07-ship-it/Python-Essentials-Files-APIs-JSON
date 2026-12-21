@@ -1,0 +1,53 @@
+[
+    {
+        "id": 1,
+        "name": "Eshwar",
+        "marks": [
+            85,
+            90,
+            80
+        ],
+        "total": 255,
+        "percentage": 85.0,
+        "grade": "B",
+        "supplementary_data": {
+            "email": "Sincere@april.biz",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Sonu",
+        "marks": [
+            70,
+            75,
+            65
+        ],
+        "total": 210,
+        "percentage": 70.0,
+        "grade": "C",
+        "supplementary_data": {
+            "email": "Shanna@melissa.tv",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Harsha",
+        "marks": [
+            95,
+            92,
+            98
+        ],
+        "total": 285,
+        "percentage": 95.0,
+        "grade": "A",
+        "supplementary_data": {
+            "email": "Nathan@yesenia.net",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson"
+        }
+    }
+]
